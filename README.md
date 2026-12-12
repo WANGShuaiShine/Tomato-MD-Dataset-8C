@@ -19,7 +19,7 @@ This dataset is specifically constructed for **fine-grained tomato detection** i
 
 ## 💾 Download
 
-**Download Link:** 👉 **[Baidu Netdisk]([https://pan.baidu.com/s/1jXn79lgneRNlTAWxhUFHDA?pwd=8888 提取码: 8888]** 
+**Download Link:** 👉 **[Baidu Netdisk]([https://pan.baidu.com/s/1jXn79lgneRNlTAWxhUFHDA?pwd=6666 提取码: 6666]** 
 **Extraction Code:** `8888`
 **Unzip Password (if any):** `8888`
 
