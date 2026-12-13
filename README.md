@@ -7,7 +7,7 @@ This repository provides the official open-source dataset for our paper TMDD-Lit
 
 This dataset is specifically constructed for **fine-grained tomato detection** in complex field environments. Unlike standard agricultural datasets that primarily focus on fruit counting, this dataset integrates both maturity grading and appearance defect recognition into a unified framework, posing new challenges for agricultural vision models.
 
-### 🍅 Key Features
+### Key Features
 - **8 Classes**: 
   - **4 Maturity Stages**: Mature-green, Turning, Pink, Red.
   - **4 Appearance Defects**: Malformed, Cracked, Spotted, Rotten.
@@ -17,13 +17,13 @@ This dataset is specifically constructed for **fine-grained tomato detection** i
 
 ---
 
-## 💾 Download
+## Download
 
 **Download Link:** 👉 **[Baidu Netdisk]([https://pan.baidu.com/s/1jXn79lgneRNlTAWxhUFHDA?pwd=6666 提取码: 6666]** 
 **Extraction Code:** `8888`
 **Unzip Password (if any):** `8888`
 
-### ❓ Why Baidu Netdisk?
+### Why Baidu Netdisk?
 We chose Baidu Netdisk over GitHub LFS for the following practical reasons:
 1. **High-Speed Access**: For researchers in China, Baidu Netdisk provides significantly faster download speeds without the need for a VPN or proxy.
 2. **File Size Limitations**: The dataset contains thousands of high-resolution images. GitHub restricts large files (files > 100MB require Git LFS, which has strict bandwidth limits). Using Baidu Netdisk prevents the repository from bloating and ensures users do not hit Git LFS quota errors.
